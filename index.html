@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <title>ハックション大作戦</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#3fb4f0">
+  <meta name="description" content="すごいくしゃみで、町も森も海もぶっ飛ばすゲームです。">
+
+  <!-- SNSでシェアしたときのカード -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="いおりゲームズ">
+  <meta property="og:title" content="ハックション大作戦">
+  <meta property="og:description" content="すごいくしゃみで、町も森も海もぶっ飛ばすゲームです。">
+  <meta property="og:url" content="https://glico800.github.io/iori-hakushon/">
+  <meta property="og:image" content="https://glico800.github.io/iori-hakushon/ogp.png">
+  <meta property="og:locale" content="ja_JP">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="icon.png">
+  <link rel="apple-touch-icon" href="icon.png">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mochiy+Pop+One&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="stage" data-scene="title">
+  <canvas id="cv" role="img" aria-label="鼻の大きな子が、くしゃみをがまんしている"></canvas>
+
+  <!-- さいしょの 画面 -->
+  <section id="title">
+    <h1><span>ハックション</span><span>大作戦</span></h1>
+    <div id="modes">
+      <button type="button" data-m="0"><kbd>1</kbd><b>遠くまで飛ばす</b></button>
+      <button type="button" data-m="1"><kbd>2</kbd><b>誰もいないモード</b></button>
+      <button type="button" data-m="2" class="red"><kbd>3</kbd><b>怒りモード</b></button>
+    </div>
+    <div id="stages"></div>
+    <div id="foot"><button id="zukan" class="chip" type="button"></button><small>声：VOICEVOX:ずんだもん、四国めたん、青山龍星</small></div>
+  </section>
+
+  <!-- 遊んでいるときの 上の 表示 -->
+  <div id="hud">
+    <div id="top"><button id="home" class="chip" type="button">やめる</button><span id="place" class="chip"></span><span id="left" class="chip"></span><span id="sp"></span><button id="mute" class="chip" type="button" aria-pressed="false" aria-label="音を消す"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9.5v5h3.5l5 4v-13l-5 4z" fill="currentColor"/><path class="wave" d="M16 9a4 4 0 0 1 0 6M18.6 6.4a8 8 0 0 1 0 11.2"/><path class="off" d="M16 9.5l5 5M21 9.5l-5 5"/></svg></button></div>
+    <div id="meter"><b id="dist"></b><div id="bar"><i></i></div><span id="sub"></span></div>
+    <div id="travel"></div>
+  </div>
+  <div id="ban" role="status"></div>
+
+  <!-- けっか -->
+  <section id="end" hidden><h2 id="endT"></h2><p id="endD"></p><p id="endS"></p><div id="ups"></div><div id="btns"></div></section>
+  <!-- ぶっ飛ばし図鑑 -->
+  <section id="book" hidden><button id="close" class="chip" type="button">とじる</button><div id="grid"></div></section>
+</main>
+<script src="e.js"></script>
+<script src="voice.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
